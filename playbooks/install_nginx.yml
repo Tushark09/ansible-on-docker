@@ -16,7 +16,7 @@
     - name: Ensure NGINX is running
       service:
         name: nginx
-        state: started00000000000000
+        state: started
         enabled: yes
 
     - name: Deploy custom index.html
