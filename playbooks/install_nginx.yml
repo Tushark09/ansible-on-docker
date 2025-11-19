@@ -1,0 +1,26 @@
+---
+- name: Install and configure NGINX on web servers
+  hosts: webservers
+  become: yes
+  tasks:
+
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+
+    - name: Install NGINX
+      apt:
+        name: nginx
+        state: present
+
+    - name: Ensure NGINX is running
+      service:
+        name: nginx
+        state: started00000000000000
+        enabled: yes
+
+    - name: Deploy custom index.html
+      copy:
+        dest: /var/www/html/index.html
+        content: |
+          <h1>Hello from {{ inventory_hostname }} - configured by Ansible!</h1>

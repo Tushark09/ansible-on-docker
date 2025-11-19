@@ -1,8 +1,3 @@
-Perfect, Manu!
-No screenshots will be included — only **pure, clean tutorial content** with all commands, configuration files, and steps exactly as we executed.
-
-🎉 Below is your **full GitHub-ready `README.md`**:
-
 ---
 
 # **Ansible Setup for Beginners on Windows (Docker Based)**
@@ -412,21 +407,3 @@ web2 ansible_host=host.docker.internal ansible_port=2223 ansible_user=root ansib
 ```
 
 ---
-
-# 🚀 **Next Steps (Tomorrow)**
-
-We can continue with:
-
-✔ Create Ansible Roles (best practice)
-✔ Add handlers (restart NGINX on change)
-✔ Deploy a real application
-✔ Use templates (Jinja2)
-✔ Ansible Galaxy & Collections
-✔ Ansible Vault for secrets
-✔ Improve Docker networking
-
-Just tell me **“next session”** whenever you're ready.
-
----
-
-If you'd like, I can also generate a **GitHub repo structure** or a **LICENSE**, `.gitignore`, etc.
