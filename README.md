@@ -1,5 +1,3 @@
----
-
 # **Ansible Setup for Beginners on Windows (Docker Based)**
 
 A Complete Step-By-Step Tutorial
